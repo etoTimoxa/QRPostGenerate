@@ -1,0 +1,7 @@
+# Fonts directory
+# Run `npm run fonts:download` to copy WOFF from @fontsource packages.
+# For PDF generation, place TTF files here:
+#   Inter-Regular.ttf
+#   Inter-Bold.ttf
+#   Roboto-Regular.ttf
+#   Roboto-Bold.ttf
